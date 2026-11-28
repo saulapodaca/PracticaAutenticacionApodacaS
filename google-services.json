@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619772932779",
+    "project_id": "ejemplologin-aba03",
+    "storage_bucket": "ejemplologin-aba03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619772932779:android:2fd29cd072ba6f9638fdee",
+        "android_client_info": {
+          "package_name": "apodaca.saul.practicaautenticacionapodacas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnEm5a2w5o1au_OVG-JO2KZ7O39jAiyEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
